@@ -1,0 +1,9 @@
+Local GraphQL fixtures | Admin API 2026-10 | simulated warehouse
+Warehouse dispatch | units=2 | merchant-managed location
+Warehouse shipment | units=1 | tracking=LAB-TRACK-001
+Verified partial fulfillment | shipped=1 | outstanding=1 | notifications=off
+Replay after reopening SQLite | original fulfillment returned
+Wrong location | rejected
+Above outstanding quantity | rejected
+Final read-back | shipped=1 | outstanding=1 | tracking=LAB-TRACK-001 | fulfillments=1
+Local transport | fulfillment mutations=1
